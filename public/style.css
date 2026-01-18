@@ -1,0 +1,50 @@
+#drop-area {
+  border: 2px dashed #0077ff;
+  padding: 20px;
+  cursor: pointer;
+  border-radius: 10px;
+  margin: 15px 0;
+}
+
+#drop-area.highlight {
+  background: #e8f2ff;
+}
+
+#fileElem {
+  display: none;
+}
+
+#fileList {
+  list-style: none;
+  padding: 0;
+}
+
+#fileList li {
+  padding: 10px;
+  margin: 5px 0;
+  background: #f2f2f2;
+  border-radius: 6px;
+  cursor: grab;
+}
+
+#previewContainer canvas {
+  margin-top: 15px;
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+/* Progress bar */
+#progressBarOuter {
+  width: 100%;
+  background: #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+#progressBarInner {
+  width: 0%;
+  height: 10px;
+  background: #0077ff;
+  transition: width 0.4s;
+}
